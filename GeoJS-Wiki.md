@@ -1,6 +1,6 @@
-## Introduction
+### Introduction
 
-## License
+### License
 >  Copyright 2013 Kitware Inc. & NYU-Poly
 >  
 >  Licensed under the Apache License, Version 2.0 (the "License");
