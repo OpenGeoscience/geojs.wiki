@@ -1,3 +1,12 @@
+
+# Renderer support
+Feature | Description | vgl | d3
+--- | --- | --- | ---
+[`pointFeature`](#pointfeature) | | X | X
+[`lineFeature`](#linefeature) | | | X
+[`graphFeature`](#graphfeature) | | | X
+
+# Feature style options
 ## `pointFeature`
 Property | Value type | Default | vgl | d3 | notes
 --- | --- | --- | --- | --- | ---
