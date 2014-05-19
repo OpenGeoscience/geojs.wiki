@@ -1,7 +1,7 @@
 ## `pointFeature`
 Property | Value type | Default | vgl | d3 | notes
 --- | --- | --- | --- | --- | ---
-`color` | RGB array with values in between 0 and 1 | `[1,1,1]` | X | X |
+`color` | RGB array with values in between 0 and 1 specifying the circle fill color | `[1,1,1]` | X | X |
 `size` | Single element array containing the radius of the circle in pixels | `[5]` | X | X | Propose changing this from an array to a number
 `opacity` | Number between 0 and 1 | `1` | X | X |
 
@@ -16,5 +16,6 @@ Property | Value type | Default | vgl | d3 | notes
 ## `graphFeature`
 Property | Value type | Default | vgl | d3 | notes
 --- | --- | --- | --- | --- | ---
-`nodes` | [`pointFeature`](#pointfeature) style object | | | X |
+`nodes` | [`pointFeature`](#pointfeature) style object | `{"size": [5], "color": [0,0,1]}`| | X |
+`lines` | [`lineFeature`](#linefeature) style object | `{"color": [1,1,1]}`| | X |
 
