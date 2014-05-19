@@ -16,5 +16,5 @@ Property | Value type | Default | vgl | d3 | notes
 ## `graphFeature`
 Property | Value type | Default | vgl | d3 | notes
 --- | --- | --- | --- | --- | ---
-`nodes` | [pointFeature](#pointFeature) style object | | | X |
+`nodes` | [`pointFeature`](#pointfeature) style object | | | X |
 
