@@ -1,10 +1,11 @@
-
 # Renderer support
 Feature | Description | vgl | d3
 --- | --- | --- | ---
 [`pointFeature`](#pointfeature) | | X | X
 [`lineFeature`](#linefeature) | | | X
 [`graphFeature`](#graphfeature) | | | X
+[`planeFeature`](#planefeature) | | X |
+
 
 # Feature style options
 ## `pointFeature`
@@ -28,3 +29,7 @@ Property | Value type | Default | vgl | d3 | notes
 `nodes` | [`pointFeature`](#pointfeature) style object | `{"size": [5], "color": [0,0,1]}`| | X |
 `lines` | [`lineFeature`](#linefeature) style object | `{"color": [1,1,1]}`| | X |
 
+## `planeFeature`
+Property | Value type | Default | vgl | d3 | notes
+--- | --- | --- | --- | --- | ---
+`image` | | | X | |
