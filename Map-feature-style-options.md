@@ -13,5 +13,8 @@ Property | Value type | Default | vgl | d3 | notes
 `opacity` | Number between 0 and 1 | `1` |   | X |
 `nodelink` | `True`: curved lines, `False`: straight lines | `False` |  | X | Possibly change to `kind="nodelink"` to support more line styles
 
-
+## `graphFeature` (d3 only)
+Property | Value type | Default | vgl | d3 | notes
+--- | --- | --- | --- | --- | ---
+`nodes` | [pointFeature](#`pointFeature`) style object | | | X |
 
