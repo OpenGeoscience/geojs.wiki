@@ -1,8 +1,9 @@
 Welcome to the geojs wiki!
-Welcome to the vgl wiki! Here you will find help on building and using GeoJS. GeoJS is the Open Source (Apache 2.0 license) library from Kitware and NYU-Poly.
+
+Here you will find help on building and using GeoJS. GeoJS is the Open Source (Apache 2.0 license) library from Kitware, EcoHealth Alliance and NYU-Poly.
 
 ### License
->  Copyright 2013 Kitware Inc. & NYU-Poly
+>  Copyright 2013 Kitware Inc., NYU-Poly, & EcoHealth Alliance
 >  
 >  Licensed under the Apache License, Version 2.0 (the "License");
 >  you may not use this file except in compliance with the License.
