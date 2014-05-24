@@ -1,5 +1,4 @@
-Welcome to the geojs wiki!
-
+**Welcome to the GeoJS wiki!**
 Here you will find help on building and using GeoJS. GeoJS is the Open Source (Apache 2.0 license) library from Kitware, EcoHealth Alliance and NYU.
 
 ### License
