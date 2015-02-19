@@ -1,6 +1,5 @@
-**Welcome to the GeoJS wiki!**
-Here you will find help on building and using GeoJS. GeoJS is a High-Performance Open Source (Apache 2.0 license) library for web based GeoInformatics. 
 
+## Documentation
 ### License
 >  Copyright 2015 Kitware Inc., NYU, & EcoHealth Alliance
 >  
